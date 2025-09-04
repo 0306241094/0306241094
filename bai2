@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <?php
+        $CT=array("Tokyo,", " Mexico City,", " New York City,", " Mumbai,", " Seoul,", " Shanghai,", " Lagos,", " Buenos Aires,", " Cairo,", " London.");
+        foreach($CT as $item){
+            echo $item;
+        }
+        echo"<br>";
+        sort($CT);  
+    ?>
+    <ul>
+        <?php
+        for( $i= 0; $i<count(value:$CT); $i++ ){
+            echo "<li>".$CT[ $i ]."</li>";
+        }
+        array_push($CT,"Los Angeles", "Calcutta", "Osaka", "Beijing");
+        echo"<br>";
+        ?>
+    </ul>
+    <ul>
+        <?php
+        for($i=0;$i<count(value:$CT); $i++) {
+            echo "<li>".$CT[ $i ]."</li>";
+        }
+        ?>
+    </ul>
+</body>
+</html>
