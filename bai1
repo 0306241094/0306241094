@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <?php
+    $TT= array("rain", "sunshine", "clouds", "hail", "sleet", "snow", "wind");
+    echo "We've seen all kinds of weather this month. At the beginning of the month, we had ".$TT[5]." and ".$TT[6].". Then came ".$TT[1]." with a few ".$TT[0]." and some ".$TT[2]." .At least we didn't get any ".$TT[3]." or ".$TT[4].".";
+    ?>
+    
+</body>
+</html>
